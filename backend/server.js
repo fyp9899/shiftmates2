@@ -5,8 +5,6 @@ const path = require('path');
 const multer = require('multer');
 const fs = require('fs');
 const bcrypt = require('bcryptjs');
-const dotenv = require('dotenv');
-dotenv.config(); // Load environment variables
 
 const app = express();
 const db = require('./db');
