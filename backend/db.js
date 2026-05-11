@@ -14,6 +14,7 @@ try {
     console.log('No .env file found, using environment variables');
 }
 
+
 // Create connection pool for Aiven MySQL with SSL
 const pool = mysql.createPool({
     host: process.env.DB_HOST || 'localhost',
